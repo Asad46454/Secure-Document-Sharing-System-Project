@@ -1,0 +1,24 @@
+{
+  "project": "Secure Document Sharing System",
+  "artifact": 1,
+  "files": [
+    ".gitignore",
+    ".pytest_cache/.gitignore",
+    ".pytest_cache/CACHEDIR.TAG",
+    ".pytest_cache/README.md",
+    ".pytest_cache/v/cache/nodeids",
+    "README.md",
+    "__pycache__/crypto_utils.cpython-313.pyc",
+    "app.py",
+    "crypto_utils.py",
+    "docs/Project_Report.docx",
+    "docs/architecture.png",
+    "docs/requirements_traceability.md",
+    "docs/test_evidence.md",
+    "docs/test_execution_record.txt",
+    "docs/threat_model.md",
+    "requirements.txt",
+    "tests/__pycache__/test_crypto_utils.cpython-313-pytest-9.0.2.pyc",
+    "tests/test_crypto_utils.py"
+  ]
+}
